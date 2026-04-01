@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1775026221 source:c:\users\elev\desktop\sirbu_darrin_xc\game\main.cpp
+	<iostream>
+	<string>
+	<thread>
+	<chrono>
+	<conio.h>
+	<random>
+	<ctime>
+
